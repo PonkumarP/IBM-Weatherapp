@@ -23,7 +23,7 @@ A simple and responsive weather forecasting app built with **React** that uses t
 
 ## ⚙️ Installation
 ```bash
-https://github.com/kishorrekumar/Weather-App.git
+https://github.com/PonkumarP/IBM-Weatherapp.git
 cd weather-app
 npm install
 npm run dev
